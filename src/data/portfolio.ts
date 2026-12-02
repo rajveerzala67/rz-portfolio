@@ -95,8 +95,8 @@ export const PORTFOLIO: PortfolioConfig = {
     phone: '+91 9265013360',
     linkedin: 'https://www.linkedin.com/in/rajveersinh-zala/',
     github: 'https://github.com/rajveerzala67',
-    resumePdf: '/assets/Rajveesinh_Zala_Resume.pdf',
-    resumeFileName: 'Rajveesinh_Zala_Resume.pdf',
+    resumePdf: '/assets/Rajveersinh_Zala_Resume.pdf',
+    resumeFileName: 'Rajveersinh_Zala_Resume.pdf',
   },
   portraits: {
     desktop: {
